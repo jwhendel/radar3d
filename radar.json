@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-27T16:24-03:00",
+ "atualizado_em": "2026-11-30T20:12-03:00",
  "itens": [
   {
    "controle": "17955386000198-1-000244/2026",
@@ -50,6 +50,38 @@
    "link": "https://pncp.gov.br/app/editais/79151312000156/2026/881"
   },
   {
+   "controle": "00394502000144-1-017805/2026",
+   "novo": "SIM",
+   "nivel": "Alta (3D no objeto)",
+   "encerra": "03/12/2026 08:30",
+   "encerra_iso": "2026-12-03T08:30",
+   "uf": "RJ",
+   "municipio": "Angra dos Reis",
+   "orgao": "COMANDO DA MARINHA",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 95/2026",
+   "objeto": "O objeto do presente procedimento é a escolha da proposta mais vantajosa para a\ncontratação, por dispensa de licitação, a fim de selecionar melhor proposta para aquisição de\nmateriais de Impressora 3d, destinados ao atendimento das necessidades do Colégio Naval,\nconforme condições, quantidades e exigências estabelecidas neste Aviso de Contratação Direta e\nseus anexos.",
+   "itens_txt": "Item 1: Equipamentos Diversos Para Serviços Profissionais tipo 2: máquina de lavar e curar, voltagem: bivolt, padrão: de mesa, m (qtd 1.0)",
+   "valor_3d": 1410.0,
+   "link": "https://pncp.gov.br/app/editais/00394502000144/2026/17805"
+  },
+  {
+   "controle": "00394502000144-1-017866/2026",
+   "novo": "SIM",
+   "nivel": "Alta (3D no objeto)",
+   "encerra": "04/12/2026 08:00",
+   "encerra_iso": "2026-12-04T08:00",
+   "uf": "RJ",
+   "municipio": "Rio de Janeiro",
+   "orgao": "COMANDO DA MARINHA",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 103/2026",
+   "objeto": "Aquisição da Impressora 3D Bambu Lab P2S Combo.",
+   "itens_txt": "Item 1: Impressora 3d padrão: fdm, tipo gabinete: aberto, material gabinete: alumínio, conexão: usb, lan(cabo), área mínima de i (qtd 1.0)",
+   "valor_3d": 15558.14,
+   "link": "https://pncp.gov.br/app/editais/00394502000144/2026/17866"
+  },
+  {
    "controle": "51501559000136-1-000102/2026",
    "novo": "NÃO",
    "nivel": "Alta (3D no objeto)",
@@ -64,22 +96,6 @@
    "itens_txt": "Item 7: FILAMENTO PARA IMPRESSÃO 3D (COR: PRETO) - CONFORME TR (qtd 10.0)\nItem 8: FILAMENTO PARA IMPRESSÃO 3D (COR: BRANCO) - CONFORME TR (qtd 10.0)\nItem 9: FILAMENTO PARA IMPRESSÃO 3D (COR: LARANJA) - CONFORME TR (qtd 6.0)\nItem 10: FILAMENTO PARA IMPRESSÃO 3D (COR: CINZA CLARO) - CONFORME TR (qtd 10.0)\nItem 11: FILAMENTO PARA IMPRESSÃO 3D (COR: AZUL ESCURO) - CONFORME TR (qtd 6.0)\nItem 12: FILAMENTO PARA IMPRESSÃO 3D (COR: AZUL CLARO) - CONFORME TR (qtd 3.0)\nItem 13: FILAMENTO PARA IMPRESSÃO 3D (COR: VERDE BANDEIRA) - CONFORME TR (qtd 5.0)\nItem 14: FILAMENTO PARA IMPRESSÃO 3D (COR: VERDE CLARO) - CONFORME TR) (qtd 3.0)\nItem 15: FILAMENTO PARA IMPRESSÃO 3D (COR: AMARELO) - CONFORME TR (qtd 3.0)\nItem 16: FILAMENTO PARA IMPRESSÃO 3D (COR: VERMELHO) - CONFORME TR (qtd 3.0)\nItem 17: FILAMENTO PARA IMPRESSÃO 3D (COR: MARROM) - CONFORME TR (qtd 5.0)\nItem 18: FILAMENTO FLEXÍVEL PARA IMPRESSÃO 3D MATERIAL TPU (COR: PRETO) - CONFORME TR (qtd 2.0)",
    "valor_3d": 11027.96,
    "link": "https://pncp.gov.br/app/editais/51501559000136/2026/102"
-  },
-  {
-   "controle": "10838653000106-1-000669/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "30/11/2026 08:00",
-   "encerra_iso": "2026-11-30T08:00",
-   "uf": "ES",
-   "municipio": "Montanha",
-   "orgao": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA DO ESPIRITO SANTO",
-   "modalidade": "Dispensa",
-   "edital": "Aviso de Contratação Direta nº 40/2026",
-   "objeto": "Aquisição de itens diversos  para atender às necessidades do projeto Circuito Científico Ambiental do  Ifes Campus Montanha conforme especificações, condições, quantidades e exigências estabelecidas no aviso de dispensa e seus anexos.",
-   "itens_txt": "Item 1: Conjunto Manutenção Impressora / Copiadora tipo: original, componentes: filamento pla, tipo impressora: 3d, característi (qtd 10.0)",
-   "valor_3d": 1497.2,
-   "link": "https://pncp.gov.br/app/editais/10838653000106/2026/669"
   },
   {
    "controle": "00394502000144-1-017426/2026",
@@ -194,6 +210,22 @@
    "link": "https://pncp.gov.br/app/editais/48031918000124/2026/3475"
   },
   {
+   "controle": "10652179000115-1-000451/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "04/12/2026 08:00",
+   "encerra_iso": "2026-12-04T08:00",
+   "uf": "PR",
+   "municipio": "Curitiba",
+   "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO PARANA",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 487/2026",
+   "objeto": "Aquisição de itens diverso de consumo com o fim de atender as demandas do projeto Ensinando e Aprendendo com o Cosmos - Campus União da Vitória.",
+   "itens_txt": "Item 1: Conjunto Manutenção Impressora / Copiadora tipo: filamento, componentes: filamento pla/abs, tipo impressora: 3d, caracte (qtd 10.0)\nItem 2: Conjunto Manutenção Impressora / Copiadora tipo: filamento, componentes: filamento pla/abs, tipo impressora: 3d, caracte (qtd 10.0)\nItem 3: Conjunto Manutenção Impressora / Copiadora tipo: filamento, componentes: filamento pla/abs, tipo impressora: 3d, caracte (qtd 4.0)\nItem 4: Conjunto Manutenção Impressora / Copiadora tipo: filamento, componentes: filamento pla/abs, tipo impressora: 3d, caracte (qtd 4.0)\nItem 5: Conjunto Manutenção Impressora / Copiadora tipo: filamento, componentes: filamento pla/abs, tipo impressora: 3d, caracte (qtd 4.0)\nItem 6: Conjunto Manutenção Impressora / Copiadora tipo: filamento, componentes: filamento pla/abs, tipo impressora: 3d, caracte (qtd 4.0)",
+   "valor_3d": 4334.68,
+   "link": "https://pncp.gov.br/app/editais/10652179000115/2026/451"
+  },
+  {
    "controle": "05149166000198-1-000060/2026",
    "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
@@ -259,7 +291,7 @@
   },
   {
    "controle": "01291707000167-1-000096/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "09/12/2026 08:59",
    "encerra_iso": "2026-12-09T08:59",
@@ -322,6 +354,22 @@
    "link": "https://pncp.gov.br/app/editais/94436474000124/2026/314"
   },
   {
+   "controle": "10882594000165-1-000772/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "10/12/2026 08:59",
+   "encerra_iso": "2026-12-10T08:59",
+   "uf": "SP",
+   "municipio": "São João da Boa Vista",
+   "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE SAO PAULO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 42/2026",
+   "objeto": "Aquisição de bens permanentes destinados às áreas de Instrumentação, Mecânica e Eletrônica, visando à estruturação dos laboratórios, à realização de atividades práticas de ensino e ao desenvolvimento de projetos acadêmicos do curso Técnico em Mecatrônica do Instituto Federal de Educação, Ciência e Tecnologia de São Paulo – Campus São João da Boa Vista, compreendendo 16 itens e 32 unidades de equipamentos, conforme especificações técnicas, quantidades, condições e exigências estabelecidas no Termo de Referência nº 15/2026 e demais anexos do Edital.\n",
+   "itens_txt": "Item 13: Impressora 3d padrão: fff/fdm, tipo gabinete: fechado, material gabinete: vidro e perfil de alumínio, conexão: usb e wif (qtd 1.0)",
+   "valor_3d": 5342.12,
+   "link": "https://pncp.gov.br/app/editais/10882594000165/2026/772"
+  },
+  {
    "controle": "29505936000156-1-000039/2026",
    "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
@@ -339,7 +387,7 @@
   },
   {
    "controle": "08929648000159-1-000048/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "10/12/2026 09:59",
    "encerra_iso": "2026-12-10T09:59",
@@ -352,22 +400,6 @@
    "itens_txt": "Item 5: LOTE 1 - Contratação de empresa especializada para a implantação de 4 Ambientes Tecnológicos de Educação Científica, est (qtd 16.0)\nItem 7: LOTE 1 - Contratação de empresa especializada para a implantação de 4 Ambientes Tecnológicos de Educação Científica, est (qtd 4.0)",
    "valor_3d": null,
    "link": "https://pncp.gov.br/app/editais/08929648000159/2026/48"
-  },
-  {
-   "controle": "08929648000159-1-000047/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "10/12/2026 09:59",
-   "encerra_iso": "2026-12-10T09:59",
-   "uf": "PB",
-   "municipio": "Cacimba de Dentro",
-   "orgao": "MUNICIPIO DE CACIMBA DE DENTRO",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 20/2026",
-   "objeto": "[Portal de Compras Públicas] - SISTEMA DE REGISTRO DE PREÇOS PARA EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A IMPLANTAÇÃO DE AMBIENTE TECNOLÓGICO DE EDUCAÇÃO CIENTÍFICA, ESTRUTURADO COM BASE EM METODOLOGIAS ATIVAS DE APRENDIZAGEM, ENVOLVENDO O FORNECIMENTO DE EQUIPAMENTOS, MATERIAIS PEDAGÓGICOS, MOBILIÁRIOS, KITS EDUCACIONAIS, FERRAMENTAS TECNOLÓGICAS, PLATAFORMA EDUCACIONAL, FORMAÇÃO DE PROFESSORES E DEMAIS RECURSOS NECESSÁRIOS À INSTALAÇÃO COMPLETA DE AMBIENTES INTEGRADOS DE APRENDIZAGEM STEAM, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DA REDE MUNICIPAL DE ENSINO DE CACIMBA DE DENTRO/PB",
-   "itens_txt": "Item 5: LOTE 1 - Contratacao de empresa especializada para a implantacao de Ambiente Tecnologico de Educacao Cientifica, estrutu (qtd 4.0)\nItem 7: LOTE 1 - Contratacao de empresa especializada para a implantacao de Ambiente Tecnologico de Educacao Cientifica, estrutu (qtd 1.0)",
-   "valor_3d": null,
-   "link": "https://pncp.gov.br/app/editais/08929648000159/2026/47"
   },
   {
    "controle": "11022597000191-1-000071/2026",
@@ -384,6 +416,38 @@
    "itens_txt": "Item 15: Impressora 3d padrão: fff/fdm, tipo gabinete: fechado, material gabinete: vidro e perfil de alumínio, conexão: usb e wif (qtd 1.0)",
    "valor_3d": 2985.0,
    "link": "https://pncp.gov.br/app/editais/11022597000191/2026/71"
+  },
+  {
+   "controle": "00394502000144-1-017812/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "11/12/2026 08:00",
+   "encerra_iso": "2026-12-11T08:00",
+   "uf": "RJ",
+   "municipio": "Rio de Janeiro",
+   "orgao": "COMANDO DA MARINHA",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 83/2026",
+   "objeto": "Aquisição de Materiais e Equipamentos para os Laboratórios e Simulador da Escola Naval",
+   "itens_txt": "Item 4: Impressora 3d alimentação: 100-240, conexão: usb, lan(cabo), material gabinete: alumínio, padrão: fdm, padrão filamentos (qtd 2.0)",
+   "valor_3d": 22532.435,
+   "link": "https://pncp.gov.br/app/editais/00394502000144/2026/17812"
+  },
+  {
+   "controle": "09074998000143-1-000025/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "11/12/2026 10:00",
+   "encerra_iso": "2026-12-11T10:00",
+   "uf": "PB",
+   "municipio": "São Sebastião do Umbuzeiro",
+   "orgao": "MUNICIPIO DE SAO SEBASTIAO DO UMBUZEIRO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 00019/2026",
+   "objeto": "[Portal de Compras Públicas] - Contratação da Aquisição de equipamentos de climatização, equipamentos tecnológicos e de informática, recursos audiovisuais, equipamentos de impressão e fabricação digital, bem como jogos, materiais e equipamentos esportivos e recreativos, destinados ao atendimento das necessidades pedagógicas, educacionais e de apoio às atividades escolares da Escola Municipal de Ensino Infantil e Fundamental Pedro Pedrosa Amador, Escola Municipal de Ensino Fundamental II Professor Mauro Severiano Leite que funcionam em regime de tempo integral, e da Creche Professora Quitéria Laurinete Campos, integrantes da Rede Municipal de Ensino de São Sebastião do Umbuzeiro–PB",
+   "itens_txt": "Item 10: Impressora 3D FDM, área mínima de impressão de 225 × 225 × 265 mm, compatível com filamentos PLA, TPU, PETG e outros (qtd 1.0)\nItem 11: Impressora 3D FFF/FDM, com conexão USB, mesa de impressão aquecida e compatibilidade com filamentos ABS e PLA (qtd 1.0)",
+   "valor_3d": 10522.2,
+   "link": "https://pncp.gov.br/app/editais/09074998000143/2026/25"
   },
   {
    "controle": "25107525000151-1-000476/2026",
@@ -403,7 +467,7 @@
   },
   {
    "controle": "64614449000122-1-004052/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "14/12/2026 09:30",
    "encerra_iso": "2026-12-14T09:30",
@@ -448,22 +512,6 @@
    "itens_txt": "Item 10: Kit peças anatômicas de gordura e músculo, réplica humano, de plástico, projetada para representar  fielmente o volume d (qtd 4.0)",
    "valor_3d": 370.24,
    "link": "https://pncp.gov.br/app/editais/45787678000102/2026/269"
-  },
-  {
-   "controle": "20296794000190-1-000022/2026",
-   "novo": "NÃO",
-   "nivel": "A confirmar (itens indisponíveis)",
-   "encerra": "10/12/2026 15:30",
-   "encerra_iso": "2026-12-10T15:30",
-   "uf": "MG",
-   "municipio": "Espera Feliz",
-   "orgao": "ESPERA FELIZ CAMARA MUNICIPAL",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 000010/2026",
-   "objeto": "Registro de Preços para futura e eventual aquisição de Equipamentos e Suprimentos de Informática para atender as necessidades da Câmara Municipal de Vereadores de Espera Feliz – MG.",
-   "itens_txt": "",
-   "valor_3d": null,
-   "link": "https://pncp.gov.br/app/editais/20296794000190/2026/22"
   }
  ]
 }
