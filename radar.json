@@ -1,6 +1,22 @@
 {
- "atualizado_em": "2026-12-07T20:41-03:00",
+ "atualizado_em": "2026-12-08T18:50-03:00",
  "itens": [
+  {
+   "controle": "13225131000119-1-000076/2026",
+   "novo": "SIM",
+   "nivel": "Alta (3D no objeto)",
+   "encerra": "10/12/2026 06:50",
+   "encerra_iso": "2026-12-10T06:50",
+   "uf": "BA",
+   "municipio": "Tanque Novo",
+   "orgao": "MUNICIPIO DE TANQUE NOVO",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº DL-078/2026",
+   "objeto": "Aquisição de kit’s de robótica e impressora 3D, destinados ao Centro de Educação Integral Professora Maria da Glória Neves e Silva.",
+   "itens_txt": "Item 2: IMPRESSORA 3D BAMBU LAB A1 COM AMS LITE COMBO 4 CORES (qtd 1.0)",
+   "valor_3d": 4935.21,
+   "link": "https://pncp.gov.br/app/editais/13225131000119/2026/76"
+  },
   {
    "controle": "51501559000136-1-000102/2026",
    "novo": "NÃO",
@@ -19,7 +35,7 @@
   },
   {
    "controle": "04378626000197-1-000125/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Alta (3D no objeto)",
    "encerra": "17/12/2026 10:00",
    "encerra_iso": "2026-12-17T10:00",
@@ -50,20 +66,20 @@
    "link": "https://pncp.gov.br/app/editais/90836693000140/2026/923"
   },
   {
-   "controle": "13910211000103-1-000177/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "08/12/2026 08:00",
-   "encerra_iso": "2026-12-08T08:00",
+   "controle": "13650403000128-1-000560/2026",
+   "novo": "SIM",
+   "nivel": "Alta (3D no objeto)",
+   "encerra": "22/12/2026 08:15",
+   "encerra_iso": "2026-12-22T08:15",
    "uf": "BA",
-   "municipio": "Jaguaquara",
-   "orgao": "MUNICIPIO DE JAGUAQUARA",
-   "modalidade": "Dispensa",
-   "edital": "Aviso de Contratação Direta nº 003/2026",
-   "objeto": "Contratação de empresa especializada para a prestação de serviços de concepção, modelagem, confecção, acabamento e montagem de maquete física tridimensional (3D), representando a cidade antiga de Jaguaquara/BA, com ênfase em um de seus primeiros bairros, contemplando a representação histórica da linha férrea e da locomotiva a vapor (maria-fumaça), com o objetivo de preservar, valorizar e divulgar o patrimônio histórico, cultural e ferroviário do município, visando apoiar o município de Jaguaquar",
-   "itens_txt": "Item 1: Prestação de serviços técnicos especializados para concepção, modelagem, confecção, pintura, acabamento, montagem e inst (qtd 1.0)",
+   "municipio": "Teixeira de Freitas",
+   "orgao": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº PE-213/2026",
+   "objeto": "Contratação de empresa especializada em fornecimento de IMPRESSORAS 3D E FILAMENTOS (material de consumo) e (material permanente), a fim de atender as demandas da Secretaria Municipal de Educação. ",
+   "itens_txt": "Item 1: 37904 IMPRESSORA 3D COM SISTEMA AUTOMÁTICO OU SEMIAUTOMÁTICO DE GERENCIAMENTO DE MÚLTIPLOS\nFILAMENTOS:Impressora 3D de t (qtd 9.0)\nItem 2: 9900516490 FILAMENTO PLA PARA IMPRESSORA\n3D:Filamento para impressão 3D em PLA, diâmetro nominal de 1,75 mm, tolerância  (qtd 1125.0)\nItem 3: 9909911394 FILAMENTO PLA PARA IMPRESSORA\n3D::Filamento para impressão 3D em PLA, diâmetro nominal de 1,75 mm, tolerância (qtd 375.0)",
    "valor_3d": null,
-   "link": "https://pncp.gov.br/app/editais/13910211000103/2026/177"
+   "link": "https://pncp.gov.br/app/editais/13650403000128/2026/560"
   },
   {
    "controle": "01291707000167-1-000096/2026",
@@ -195,7 +211,7 @@
   },
   {
    "controle": "10882594000165-1-000806/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "11/12/2026 08:00",
    "encerra_iso": "2026-12-11T08:00",
@@ -354,22 +370,6 @@
    "link": "https://pncp.gov.br/app/editais/63025530000104/2026/4708"
   },
   {
-   "controle": "76285337000154-1-000138/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "16/12/2026 09:00",
-   "encerra_iso": "2026-12-16T09:00",
-   "uf": "PR",
-   "municipio": "Ivatuba",
-   "orgao": "MUNICIPIO DE IVATUBA",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 46/2026",
-   "objeto": "Contratação de Pessoa Jurídica para Fornecimento de equipamentos para implantação de laboratório de robótica educacional, para alunos da rede municipal de ensino, com prestação de serviço associado",
-   "itens_txt": "Item 8: Equipamento Maker de Impressão 3D (qtd 1.0)\nItem 9: Filamento PLA para impressão 3D (qtd 15.0)",
-   "valor_3d": 11058.380000000001,
-   "link": "https://pncp.gov.br/app/editais/76285337000154/2026/138"
-  },
-  {
    "controle": "21195755000169-1-000137/2026",
    "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
@@ -384,6 +384,22 @@
    "itens_txt": "Item 6: Impressora 3d padrão: msla, tipo gabinete: fechado, material gabinete: polímero, conexão: usb, área mínima de impressão: (qtd 1.0)\nItem 16: Impressora 3d padrão: sla, tipo gabinete: fechado, material gabinete: estrutura metálica, área mínima de impressão: 353  (qtd 1.0)",
    "valor_3d": 116043.37999999999,
    "link": "https://pncp.gov.br/app/editais/21195755000169/2026/137"
+  },
+  {
+   "controle": "76285337000154-1-000138/2026",
+   "novo": "NÃO",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "16/12/2026 09:00",
+   "encerra_iso": "2026-12-16T09:00",
+   "uf": "PR",
+   "municipio": "Ivatuba",
+   "orgao": "MUNICIPIO DE IVATUBA",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 46/2026",
+   "objeto": "Contratação de Pessoa Jurídica para Fornecimento de equipamentos para implantação de laboratório de robótica educacional, para alunos da rede municipal de ensino, com prestação de serviço associado",
+   "itens_txt": "Item 8: Equipamento Maker de Impressão 3D (qtd 1.0)\nItem 9: Filamento PLA para impressão 3D (qtd 15.0)",
+   "valor_3d": 11058.380000000001,
+   "link": "https://pncp.gov.br/app/editais/76285337000154/2026/138"
   },
   {
    "controle": "01612831000187-1-000075/2026",
@@ -467,7 +483,7 @@
   },
   {
    "controle": "00394452000103-1-025854/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "18/12/2026 09:00",
    "encerra_iso": "2026-12-18T09:00",
@@ -480,22 +496,6 @@
    "itens_txt": "Item 65: Impressora 3d padrão: sla, tipo gabinete: fechado, material gabinete: polímero, conexão: usb, alimentação: bivolt, padrã (qtd 1.0)",
    "valor_3d": 225000.0,
    "link": "https://pncp.gov.br/app/editais/00394452000103/2026/25854"
-  },
-  {
-   "controle": "76208867000107-1-000720/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "18/12/2026 09:00",
-   "encerra_iso": "2026-12-18T09:00",
-   "uf": "PR",
-   "municipio": "Cascavel",
-   "orgao": "MUNICIPIO DE CASCAVEL",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 135/2026",
-   "objeto": "Registro de preços para quisição de materiais de artes e artesanato em atendimento a Divisão de Atenção à Saúde Mental em cumprimento às Emendas Impositivas da Câmara Municipal.",
-   "itens_txt": "Item 12: Tinta Artística composição: a base de resina acrílica, tipo: dimensional relevo 3d metallic, cor: vermelho, aplicação: a (qtd 110.0)\nItem 13: Tinta Artística composição: a base de resina acrílica, tipo: dimensional relevo 3d metallic, cor: vermelho, aplicação: a (qtd 110.0)",
-   "valor_3d": 1472.9,
-   "link": "https://pncp.gov.br/app/editais/76208867000107/2026/720"
   },
   {
    "controle": "07911696000157-1-000202/2026",
@@ -514,8 +514,24 @@
    "link": "https://pncp.gov.br/app/editais/07911696000157/2026/202"
   },
   {
+   "controle": "76208867000107-1-000720/2026",
+   "novo": "NÃO",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "18/12/2026 09:00",
+   "encerra_iso": "2026-12-18T09:00",
+   "uf": "PR",
+   "municipio": "Cascavel",
+   "orgao": "MUNICIPIO DE CASCAVEL",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 135/2026",
+   "objeto": "Registro de preços para quisição de materiais de artes e artesanato em atendimento a Divisão de Atenção à Saúde Mental em cumprimento às Emendas Impositivas da Câmara Municipal.",
+   "itens_txt": "Item 12: Tinta Artística composição: a base de resina acrílica, tipo: dimensional relevo 3d metallic, cor: vermelho, aplicação: a (qtd 110.0)\nItem 13: Tinta Artística composição: a base de resina acrílica, tipo: dimensional relevo 3d metallic, cor: vermelho, aplicação: a (qtd 110.0)",
+   "valor_3d": 1472.9,
+   "link": "https://pncp.gov.br/app/editais/76208867000107/2026/720"
+  },
+  {
    "controle": "18244418000100-1-000136/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "21/12/2026 08:00",
    "encerra_iso": "2026-12-21T08:00",
@@ -531,7 +547,7 @@
   },
   {
    "controle": "06085415000191-1-000022/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "23/12/2026 08:59",
    "encerra_iso": "2026-12-23T08:59",
