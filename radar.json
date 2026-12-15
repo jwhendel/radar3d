@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T00:06-03:00",
+ "atualizado_em": "2026-12-15T04:27-03:00",
  "itens": [
   {
    "controle": "10784782000150-1-000572/2026",
@@ -19,7 +19,7 @@
   },
   {
    "controle": "76105618000188-1-000796/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Alta (3D no objeto)",
    "encerra": "17/12/2026 00:00",
    "encerra_iso": "2026-12-17T00:00",
@@ -35,7 +35,7 @@
   },
   {
    "controle": "76105618000188-1-000795/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Alta (3D no objeto)",
    "encerra": "17/12/2026 08:00",
    "encerra_iso": "2026-12-17T08:00",
@@ -51,7 +51,7 @@
   },
   {
    "controle": "10648539000105-1-000310/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Alta (3D no objeto)",
    "encerra": "17/12/2026 09:00",
    "encerra_iso": "2026-12-17T09:00",
@@ -128,54 +128,6 @@
    "itens_txt": "Item 2310817: Disponibilização mensal de solução educacional de fabricação digital e prototipagem tridimensional, composta por impress (qtd 1080.0)\nItem 2310818: Filamento PLA ou PLA+ compatível com os equipamentos ofertados, destinado à composição do kit inicial de implantação, te (qtd 720.0)",
    "valor_3d": 1317733.2000000002,
    "link": "https://pncp.gov.br/app/editais/29138302000102/2026/261"
-  },
-  {
-   "controle": "25107525000151-1-000476/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "14/12/2026 08:30",
-   "encerra_iso": "2026-12-14T08:30",
-   "uf": "GO",
-   "municipio": "Senador Canedo",
-   "orgao": "MUNICIPIO DE SENADOR CANEDO",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 132/2026",
-   "objeto": "[Portal de Compras Públicas] - . AQUISIÇÃO DE EQUIPAMENTOS, KITS EDUCACIONAIS E MATERIAIS TECNOLÓGICOS DESTINADOS À IMPLANTAÇÃO E AO FUNCIONAMENTO DE UM LABORATÓRIO DE ROBÓTICA EDUCACIONAL NA ESCOLA MUNICIPAL ABDON FERREIRA, VISANDO AO DESENVOLVIMENTO DE PRÁTICAS PEDAGÓGICAS INOVADORAS, ALINHADAS À EDUCAÇÃO DIGITAL, À CULTURA MAKER E AO PENSAMENTO COMPUTACIONAL, COM RECURSOS ORIUNDOS DA EMENDA PARLAMENTAR FEDERAL Nº 202444780004 (TRANSFERÊNCIA ESPECIAL), DE AUTORIA DA DEPUTADA FEDERAL SILVYE ALVES,",
-   "itens_txt": "Item 32: IMPRESSORA 3D FDM EDUCACIONAL TIPO BAMBU LAB A1 OU EQUIVALENTE/SUPERIOR, TENSAO 220V, TECNOLOGIA DE IMPRESSAO POR DEPOSI (qtd 1.0)\nItem 33: FILAMENTO PLA 1,75 MM PARA IMPRESSORA 3D FDM, CARRETEL LACRADO DE 1 KG, TOLERANCIA DIMENSIONAL DE ±0,03 MM OU MELHOR, EM (qtd 5.0)",
-   "valor_3d": 4098.32,
-   "link": "https://pncp.gov.br/app/editais/25107525000151/2026/476"
-  },
-  {
-   "controle": "18675983000121-1-000216/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "14/12/2026 09:00",
-   "encerra_iso": "2026-12-14T09:00",
-   "uf": "MG",
-   "municipio": "Pouso Alegre",
-   "orgao": "MUNICIPIO DE POUSO ALEGRE",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº PRE 111/2026",
-   "objeto": "AQUISIÇÃO DE COMPONENTES, MATERIAIS E QUIPAMENTOS PARA IMPLANTAÇÃO E FUNCIONAMENTO DO LABORATÓRIO DE ROBÓTICA EDUCACIONAL DO CONECTA (POLO MUNICIPAL DE ESTUDOS INTEGRADOS), DESTINADOS AOS ALUNOS DA REDE MUNICIPAL DE ENSINO DE POUSO ALEGRE/MG.",
-   "itens_txt": "Item 95: FILAMENTO PLA 1,75MM 1KG EM CORES VARIADAS INCLUINDO -  AZUL, AMARELO, VERDE, PRETO, BRANCO E VERMELHO EM QUANTIDADES IG (qtd 18.0)\nItem 97: IMPRESSORA 3D DO TIPO FDM, COM CâMARA FECHADA, VOLUME MíNIMO DE IMPRESSãO DE 220X220X250 MM, AUTONIVELAMENTO AUTOMáTICO, (qtd 2.0)",
-   "valor_3d": 10019.74,
-   "link": "https://pncp.gov.br/app/editais/18675983000121/2026/216"
-  },
-  {
-   "controle": "64614449000122-1-004052/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "14/12/2026 09:30",
-   "encerra_iso": "2026-12-14T09:30",
-   "uf": "SP",
-   "municipio": "Tarumã",
-   "orgao": "MUNICIPIO DE TARUMA",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 85/2026",
-   "objeto": "AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA, RECURSOS TECNOLÓGICOS, EQUIPAMENTOS AUDIOVISUAIS E MOBILIÁRIO DESTINADOS À IMPLANTAÇÃO E AO FUNCIONAMENTO DO ESPAÇO DA JUVENTUDE DO MUNICÍPIO DE TARUMÃ/SP",
-   "itens_txt": "Item 4: IMPRESSORA 3D BAMBU COM SISTEMA AMS, TECNOLOGIA FDM, ESTRUTURA FECHADA, VOLUME DE IMPRESSAO DE 256 × 256 × 256 MM, BICO  (qtd 1.0)",
-   "valor_3d": 5293.48,
-   "link": "https://pncp.gov.br/app/editais/64614449000122/2026/4052"
   },
   {
    "controle": "00394452000103-1-025760/2026",
@@ -291,7 +243,7 @@
   },
   {
    "controle": "10652179000115-1-000492/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "17/12/2026 08:00",
    "encerra_iso": "2026-12-17T08:00",
@@ -384,6 +336,38 @@
    "itens_txt": "Item 1: Impressora 3d padrão: fdm, tipo gabinete: aberto, material gabinete: alumínio, conexão: usb, lan(cabo), área mínima de i (qtd 30.0)\nItem 4: Impressora 3d padrão: fdm, tipo gabinete: aberto, material gabinete: alumínio, conexão: usb, lan(cabo), área mínima de i (qtd 10.0)",
    "valor_3d": 90180.0,
    "link": "https://pncp.gov.br/app/editais/10979446000163/2026/129"
+  },
+  {
+   "controle": "05940740000121-1-000382/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "18/12/2026 08:00",
+   "encerra_iso": "2026-12-18T08:00",
+   "uf": "MG",
+   "municipio": "Belo Horizonte",
+   "orgao": "TRIBUNAL REGIONAL ELEITORAL DE MINAS GERAIS",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 579/2026",
+   "objeto": "Aquisição de 150 (cento e cinquenta) unidades de miniatura decorativa de urna eletrônica",
+   "itens_txt": "Item 1: Brinde tipo: escultura, material: resina, comprimento: 40, largura: 9,5, cor: transparente, características adicionais:  (qtd 150.0)",
+   "valor_3d": 22851.0,
+   "link": "https://pncp.gov.br/app/editais/05940740000121/2026/382"
+  },
+  {
+   "controle": "10652179000115-1-000497/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "18/12/2026 09:00",
+   "encerra_iso": "2026-12-18T09:00",
+   "uf": "PR",
+   "municipio": "Curitiba",
+   "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO PARANA",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 526/2026",
+   "objeto": "Aquisição de materiais consumo e permanentes faltantes para os Projetos de Extensão contemplados via Edital MEC 2026 para o Instituto Federal do Paraná - IFPR Campus Cascavel",
+   "itens_txt": "Item 9: Impressora 3d padrão: fff/fdm, tipo gabinete: fechado, material gabinete: aço, conexão: usb, área mínima de impressão: 2 (qtd 1.0)",
+   "valor_3d": 717.15,
+   "link": "https://pncp.gov.br/app/editais/10652179000115/2026/497"
   },
   {
    "controle": "00394452000103-1-025854/2026",
@@ -579,7 +563,7 @@
   },
   {
    "controle": "00394452000103-1-001268/2027",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "28/12/2026 09:00",
    "encerra_iso": "2026-12-28T09:00",
@@ -659,7 +643,7 @@
   },
   {
    "controle": "63025530000104-1-004884/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "13/01/2027 09:00",
    "encerra_iso": "2027-01-13T09:00",
