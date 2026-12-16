@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T01:41-03:00",
+ "atualizado_em": "2026-12-16T16:50-03:00",
  "itens": [
   {
    "controle": "76105618000188-1-000796/2026",
@@ -82,6 +82,22 @@
    "link": "https://pncp.gov.br/app/editais/90836693000140/2026/923"
   },
   {
+   "controle": "11402887000160-1-000179/2026",
+   "novo": "SIM",
+   "nivel": "Alta (3D no objeto)",
+   "encerra": "22/12/2026 08:00",
+   "encerra_iso": "2026-12-22T08:00",
+   "uf": "SC",
+   "municipio": "Florianópolis",
+   "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE SANTA CATARINA",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 313/2026",
+   "objeto": "Impressora 3D - Impressora 3D, com tecnologia de impressão por deposição de material fundido.  Volume de impressão mínimo de 235,5 mm x 256 mm x 256 mm (L x P x A). Com chassi fabricado em aço e plástico.",
+   "itens_txt": "Item 1: Impressora 3d tipo: caneta impressora, conexão: usb, padrão filamentos: abs e pla, características adicionais: 9 níveis  (qtd 2.0)",
+   "valor_3d": 28815.42,
+   "link": "https://pncp.gov.br/app/editais/11402887000160/2026/179"
+  },
+  {
    "controle": "13650403000128-1-000560/2026",
    "novo": "NÃO",
    "nivel": "Alta (3D no objeto)",
@@ -112,54 +128,6 @@
    "itens_txt": "Item 2310817: Disponibilização mensal de solução educacional de fabricação digital e prototipagem tridimensional, composta por impress (qtd 1080.0)\nItem 2310818: Filamento PLA ou PLA+ compatível com os equipamentos ofertados, destinado à composição do kit inicial de implantação, te (qtd 720.0)",
    "valor_3d": 1317733.2000000002,
    "link": "https://pncp.gov.br/app/editais/29138302000102/2026/261"
-  },
-  {
-   "controle": "10779511000107-1-000290/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "16/12/2026 09:00",
-   "encerra_iso": "2026-12-16T09:00",
-   "uf": "RJ",
-   "municipio": "Campos dos Goytacazes",
-   "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA FLUMINENSE.",
-   "modalidade": "Dispensa",
-   "edital": "Aviso de Contratação Direta nº 455/2026",
-   "objeto": "Aquisição de insumos e materiais destinados ao atendimento das demandas do Curso Técnico em Mecânica do Centro de Referência de Cordeiro do Instituto Federal Fluminense, conforme condições, quantidades e exigências estabelecidas no Termo de Referência, com 41 itens divididos em 9 grupos.",
-   "itens_txt": "Item 36: Peça / Acessório - Impressora / Copiadora Peça / Acessório - Impressora / Copiadora, Tipo 2:Bico, Aplicação 1:Impressora (qtd 10.0)\nItem 37: Conjunto Manutenção Impressora / Copiadora Conjunto Manutenção Impressora / Copiadora, Tipo:Filamento, Componentes:Filam (qtd 15.0)",
-   "valor_3d": 2177.15,
-   "link": "https://pncp.gov.br/app/editais/10779511000107/2026/290"
-  },
-  {
-   "controle": "21195755000169-1-000137/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "16/12/2026 09:00",
-   "encerra_iso": "2026-12-16T09:00",
-   "uf": "MG",
-   "municipio": "Juiz de Fora",
-   "orgao": "UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 559/2026",
-   "objeto": "Aquisição de APARELHOS, EQUIPAMENTOS, UTENSÍLIOS MÉDICOS, ODONTOLÓGICOS, LABORATORIAIS, HOSPITALARES, MÁQUINAS, UTENSÍLIOS DIVERSOS, VEÍCULOS DIVERSOS E EQUIPAMENTOS PARA ÁUDIO, VÍDEO E FOTO E EQUIPAMENTOS DE PROCESSAMENTO DE DADOS.",
-   "itens_txt": "Item 6: Impressora 3d padrão: msla, tipo gabinete: fechado, material gabinete: polímero, conexão: usb, área mínima de impressão: (qtd 1.0)\nItem 16: Impressora 3d padrão: sla, tipo gabinete: fechado, material gabinete: estrutura metálica, área mínima de impressão: 353  (qtd 1.0)",
-   "valor_3d": 116043.37999999999,
-   "link": "https://pncp.gov.br/app/editais/21195755000169/2026/137"
-  },
-  {
-   "controle": "76285337000154-1-000138/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "16/12/2026 09:00",
-   "encerra_iso": "2026-12-16T09:00",
-   "uf": "PR",
-   "municipio": "Ivatuba",
-   "orgao": "MUNICIPIO DE IVATUBA",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 46/2026",
-   "objeto": "Contratação de Pessoa Jurídica para Fornecimento de equipamentos para implantação de laboratório de robótica educacional, para alunos da rede municipal de ensino, com prestação de serviço associado",
-   "itens_txt": "Item 8: Equipamento Maker de Impressão 3D (qtd 1.0)\nItem 9: Filamento PLA para impressão 3D (qtd 15.0)",
-   "valor_3d": 11058.380000000001,
-   "link": "https://pncp.gov.br/app/editais/76285337000154/2026/138"
   },
   {
    "controle": "10652179000115-1-000492/2026",
@@ -562,6 +530,22 @@
    "link": "https://pncp.gov.br/app/editais/23221351000128/2026/58"
   },
   {
+   "controle": "76105634000170-1-000321/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "12/01/2027 08:00",
+   "encerra_iso": "2027-01-12T08:00",
+   "uf": "PR",
+   "municipio": "Colombo",
+   "orgao": "MUNICIPIO DE COLOMBO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº PCE 90/2026",
+   "objeto": "Contratação de empresa especializada na prestação de serviços continuados de Tecnologia da Informação para o fornecimento de uma Solução Integrada de Transformação Digital e Desmaterialização de Processos Administrativos, em modalidade XaaS",
+   "itens_txt": "Item 9: IMPRESSORA 3D (qtd 60.0)",
+   "valor_3d": 51057.0,
+   "link": "https://pncp.gov.br/app/editais/76105634000170/2026/321"
+  },
+  {
    "controle": "63025530000104-1-004884/2026",
    "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
@@ -576,6 +560,22 @@
    "itens_txt": "Item 13: Impressora 3d padrão: fdm, tipo gabinete: aberto, material gabinete: alumínio, conexão: usb, lan(cabo), área mínima de i (qtd 1.0)\nItem 14: Impressora 3d padrão: fff/fdm, tipo gabinete: fechado, material gabinete: vidro e perfil de alumínio, conexão: usb e wif (qtd 2.0)\nItem 15: Impressora 3d padrão: sla, tipo gabinete: fechado, material gabinete: polímero, conexão: usb, alimentação: bivolt, padrã (qtd 1.0)",
    "valor_3d": null,
    "link": "https://pncp.gov.br/app/editais/63025530000104/2026/4884"
+  },
+  {
+   "controle": "45279635000108-1-001073/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "20/01/2027 09:30",
+   "encerra_iso": "2027-01-20T09:30",
+   "uf": "SP",
+   "municipio": "Atibaia",
+   "orgao": "MUNICIPIO DE ATIBAIA",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº PE 229/2026",
+   "objeto": "PRESTAÇÃO DE SERVIÇOS DE CONFECÇÃO DE PRÓTESES ODONTOLÓGICAS REMOVÍVEIS MAXILARES E MANDIBULARES, TOTAIS MAXILARES E MANDIBULARES E PLACA DE MORDIDA, UTILIZANDO TECNOLOGIA DIGITAL, PARA TRATAMENTO DOS PACIENTES USUÁRIOS DA REDE MUNICIPAL DE SAÚDE, ATRAVÉS DA DIVISÃO DE SAÚDE BUCAL, PELO PERÍODO DE 12 (DOZE) MESES, CONFORME EXIGÊNCIAS E ESPECIFICAÇÕES CONSTANTES NO TERMO DE REFERÊNCIA.",
+   "itens_txt": "Item 7: MOLDAGEM E CONFECÇÃO DIGITAL DE PLACA OCLUSAL\nESPECIFICAÇÕES: \nESCANEAMENTO E DIGITALIZAÇÃO DA CAVIDADE ORAL SUPERIOR E  (qtd 50.0)",
+   "valor_3d": 9738.0,
+   "link": "https://pncp.gov.br/app/editais/45279635000108/2026/1073"
   },
   {
    "controle": "45787678000102-1-000269/2026",
