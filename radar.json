@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T14:27-03:00",
+ "atualizado_em": "2026-12-23T14:07-03:00",
  "itens": [
   {
    "controle": "29138302000102-1-000261/2026",
@@ -19,7 +19,7 @@
   },
   {
    "controle": "25107525000151-1-000500/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Alta (3D no objeto)",
    "encerra": "11/01/2027 08:30",
    "encerra_iso": "2027-01-11T08:30",
@@ -34,8 +34,24 @@
    "link": "https://pncp.gov.br/app/editais/25107525000151/2026/500"
   },
   {
-   "controle": "17577524000142-1-000068/2026",
+   "controle": "18239038000187-1-000094/2026",
    "novo": "SIM",
+   "nivel": "Alta (3D no objeto)",
+   "encerra": "11/01/2027 09:00",
+   "encerra_iso": "2027-01-11T09:00",
+   "uf": "MG",
+   "municipio": "Belo Horizonte",
+   "orgao": "EMPRESA DE INFORMATICA E INFORMACAO DO MUN.BHTE S/",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 24/2026",
+   "objeto": "Promover registro de preços, pelo período de 12 (doze) meses, para aquisição de um lote de impressoras 3D e um lote de filamentos para impressão 3D, conforme definições e especificações contidas no termo de referência e anexos deste edital. ",
+   "itens_txt": "Item 1: Impressora 3d alimentação: bivolt, conexão: usb e wifi, material gabinete: polímero, padrão: msla, padrão filamentos: re (qtd 7.0)\nItem 2: Conjunto Manutenção Impressora / Copiadora características adicionais: espessura: 1,75 mm; diversas cores, componentes:  (qtd 1.0)",
+   "valor_3d": null,
+   "link": "https://pncp.gov.br/app/editais/18239038000187/2026/94"
+  },
+  {
+   "controle": "17577524000142-1-000068/2026",
+   "novo": "NÃO",
    "nivel": "Alta (3D no objeto)",
    "encerra": "12/01/2027 09:00",
    "encerra_iso": "2027-01-12T09:00",
@@ -48,54 +64,6 @@
    "itens_txt": "Item 1: Impressora 3d alimentação: bivolt, características adicionais: com aquecimento, velocidade de impressão 600 mm/s, conexã (qtd 20.0)\nItem 2: Conjunto Manutenção Impressora / Copiadora componentes: filamento pla, tipo: filamento, tipo impressora: 3d (qtd 160.0)\nItem 3: Conjunto Manutenção Impressora / Copiadora características adicionais: espessura: 1,75 mm, componentes: filamento tpu, t (qtd 40.0)",
    "valor_3d": 133802.8,
    "link": "https://pncp.gov.br/app/editais/17577524000142/2026/68"
-  },
-  {
-   "controle": "01612484000192-1-000028/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "23/12/2026 08:59",
-   "encerra_iso": "2026-12-23T08:59",
-   "uf": "MG",
-   "municipio": "Santo Antônio do Retiro",
-   "orgao": "MUNICIPIO DE SANTO ANTONIO DO RETIRO",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 23/2026",
-   "objeto": "[Portal de Compras Públicas] - SRP – Sistema De Registro De Preços para futura e eventual aquisição de materiais, componentes, acessórios, equipamentos e suprimentos de informática, móveis, eletrodomésticos, eletroeletrônicos, equipamentos e mobiliários em geral, destinados à manutenção, reposição, modernização, ampliação e estruturação das diversas secretarias, unidades e demais órgãos da administração pública do Município de Santo Antônio Do Retiro/MG, conforme especificações técnicas, quantidades, condições e exigências estabelecidas no termo de referência, no edital e em seus anexos",
-   "itens_txt": "Item 41: FILAMENTO TERMOPLASTICO COMPOSTO DE ACIDO POLILATICO, BIODEGRADAVEL E \"ECO - FRIENDLY\". FABRICADO A PARTIR DO PROCESSAME (qtd 30.0)",
-   "valor_3d": 2928.6,
-   "link": "https://pncp.gov.br/app/editais/01612484000192/2026/28"
-  },
-  {
-   "controle": "06085415000191-1-000022/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "23/12/2026 08:59",
-   "encerra_iso": "2026-12-23T08:59",
-   "uf": "PE",
-   "municipio": "Taquaritinga do Norte",
-   "orgao": "SECRETARIA DE EDUCACAO E CULTURA DE TAQUARITINGA DO NORTE",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 5/2026",
-   "objeto": "[Portal de Compras Públicas] - Registro de Preços visando a futura e eventual aquisição de materiais esportivos, acessórios de treinamento, redes e itens de premiação (troféus e medalhas), para atender às necessidades das atividades esportivas, educacionais, recreativas e eventos promovidos pela Secretaria Municipal de Educação, Cultura e Esportes de Taquaritinga do Norte/PE, pelo período de 12 (doze) meses, conforme condições, quantidades e exigências estabelecidas no Termo de Referência",
-   "itens_txt": "Item 25: Medalha. Material: (RESINA 3D), acrilico Formato: Redondo, oval, hexagonal ou personalizado. Dimensoes: Variam entre 5 c (qtd 2000.0)",
-   "valor_3d": 34760.0,
-   "link": "https://pncp.gov.br/app/editais/06085415000191/2026/22"
-  },
-  {
-   "controle": "08929648000159-1-000050/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "23/12/2026 09:59",
-   "encerra_iso": "2026-12-23T09:59",
-   "uf": "PB",
-   "municipio": "Cacimba de Dentro",
-   "orgao": "MUNICIPIO DE CACIMBA DE DENTRO",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 20/2026",
-   "objeto": "[Portal de Compras Públicas] - SISTEMA DE REGISTRO DE PREÇOS PARA EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A IMPLANTAÇÃO DE AMBIENTE TECNOLÓGICO DE EDUCAÇÃO CIENTÍFICA, ESTRUTURADO COM BASE EM METODOLOGIAS ATIVAS DE APRENDIZAGEM, ENVOLVENDO O FORNECIMENTO DE EQUIPAMENTOS, MATERIAIS PEDAGÓGICOS, MOBILIÁRIOS, KITS EDUCACIONAIS, FERRAMENTAS TECNOLÓGICAS, PLATAFORMA EDUCACIONAL, FORMAÇÃO DE PROFESSORES E DEMAIS RECURSOS NECESSÁRIOS À INSTALAÇÃO COMPLETA DE AMBIENTES INTEGRADOS DE APRENDIZAGEM STEAM, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DA REDE MUNICIPAL DE ENSINO DE CACIMBA DE DENTRO/PB",
-   "itens_txt": "Item 5: LOTE 1 - Contratação de empresa especializada para a implantação de 4 Ambientes Tecnológicos de Educação Científica, est (qtd 16.0)\nItem 7: LOTE 1 - Contratação de empresa especializada para a implantação de 4 Ambientes Tecnológicos de Educação Científica, est (qtd 4.0)",
-   "valor_3d": null,
-   "link": "https://pncp.gov.br/app/editais/08929648000159/2026/50"
   },
   {
    "controle": "00394452000103-1-001268/2027",
@@ -144,6 +112,22 @@
    "itens_txt": "Item 17: 0011435 - MEDALHAS IMPRESSÃO 3D, COM ALTO RELEVO, PARA EVENTOS ESPORTIVOS E OUTROS (qtd 400.0)",
    "valor_3d": 4640.0,
    "link": "https://pncp.gov.br/app/editais/08349086000174/2026/150"
+  },
+  {
+   "controle": "34164319000174-1-000235/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "04/01/2027 08:00",
+   "encerra_iso": "2027-01-04T08:00",
+   "uf": "RJ",
+   "municipio": "Rio de Janeiro",
+   "orgao": "CASA DA MOEDA DO BRASIL",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 197/2026",
+   "objeto": "Aquisição de Cartucho e Tanque resina para impressora. ATENÇÃO: somente serão aceitos itens de fabricação Formlabs! Recomendação técnica.",
+   "itens_txt": "Item 2: Peça / Acessório - Impressora / Copiadora aplicação: pré-lavagem, lavagem final em impressora 3d odonto, características (qtd 3.0)",
+   "valor_3d": 5067.0,
+   "link": "https://pncp.gov.br/app/editais/34164319000174/2026/235"
   },
   {
    "controle": "15023898000190-1-000120/2026",
@@ -224,6 +208,22 @@
    "itens_txt": "Item 7: MOLDAGEM E CONFECÇÃO DIGITAL DE PLACA OCLUSAL\nESPECIFICAÇÕES: \nESCANEAMENTO E DIGITALIZAÇÃO DA CAVIDADE ORAL SUPERIOR E  (qtd 50.0)",
    "valor_3d": 9738.0,
    "link": "https://pncp.gov.br/app/editais/45279635000108/2026/1073"
+  },
+  {
+   "controle": "10626896000172-1-000482/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "27/01/2027 08:00",
+   "encerra_iso": "2027-01-27T08:00",
+   "uf": "MG",
+   "municipio": "Belo Horizonte",
+   "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MINAS GERAIS",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 542/2026",
+   "objeto": "Aquisição de equipamentos para a fase II do Canastra HUB - Campus Bambuí do IFMG.",
+   "itens_txt": "Item 23: Impressora 3d padrão: msla, tipo gabinete: fechado, material gabinete: polímero, conexão: usb e wifi, área mínima de imp (qtd 2.0)\nItem 24: Impressora 3d padrão: sla, tipo gabinete: fechado, conexão: usb, área mínima de impressão: larg: 115 x prof.: 115 x alt. (qtd 2.0)",
+   "valor_3d": 17216.34,
+   "link": "https://pncp.gov.br/app/editais/10626896000172/2026/482"
   },
   {
    "controle": "45787678000102-1-000269/2026",
