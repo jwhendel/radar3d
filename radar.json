@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T14:07-03:00",
+ "atualizado_em": "2026-12-24T14:07-03:00",
  "itens": [
   {
    "controle": "29138302000102-1-000261/2026",
@@ -35,7 +35,7 @@
   },
   {
    "controle": "18239038000187-1-000094/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Alta (3D no objeto)",
    "encerra": "11/01/2027 09:00",
    "encerra_iso": "2027-01-11T09:00",
@@ -115,7 +115,7 @@
   },
   {
    "controle": "34164319000174-1-000235/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "04/01/2027 08:00",
    "encerra_iso": "2027-01-04T08:00",
@@ -194,6 +194,22 @@
    "link": "https://pncp.gov.br/app/editais/63025530000104/2026/4884"
   },
   {
+   "controle": "00394452000103-1-026619/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "14/01/2027 09:30",
+   "encerra_iso": "2027-01-14T09:30",
+   "uf": "RN",
+   "municipio": "Natal",
+   "orgao": "COMANDO DO EXERCITO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 58/2026",
+   "objeto": "Eventual aquisição de material de consumo Odontológico Periodontal, Ortodôntico e de Odontologia Hospitalar, para suprir as necessidades  do Hospital de Guarnição de Natal e Participantes.",
+   "itens_txt": "Item 141: Peça / Acessório - Impressora / Copiadora tipo 3: tanque de resina, referência 2: tanque de resina form3 - v2.1., aplica (qtd 30.0)",
+   "valor_3d": 33773.001,
+   "link": "https://pncp.gov.br/app/editais/00394452000103/2026/26619"
+  },
+  {
    "controle": "45279635000108-1-001073/2026",
    "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
@@ -211,7 +227,7 @@
   },
   {
    "controle": "10626896000172-1-000482/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "27/01/2027 08:00",
    "encerra_iso": "2027-01-27T08:00",
