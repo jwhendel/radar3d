@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T14:07-03:00",
+ "atualizado_em": "2026-12-25T14:08-03:00",
  "itens": [
   {
    "controle": "29138302000102-1-000261/2026",
@@ -195,7 +195,7 @@
   },
   {
    "controle": "00394452000103-1-026619/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "14/01/2027 09:30",
    "encerra_iso": "2027-01-14T09:30",
