@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T14:08-03:00",
+ "atualizado_em": "2026-12-28T17:41-03:00",
  "itens": [
   {
    "controle": "29138302000102-1-000261/2026",
@@ -64,38 +64,6 @@
    "itens_txt": "Item 1: Impressora 3d alimentação: bivolt, características adicionais: com aquecimento, velocidade de impressão 600 mm/s, conexã (qtd 20.0)\nItem 2: Conjunto Manutenção Impressora / Copiadora componentes: filamento pla, tipo: filamento, tipo impressora: 3d (qtd 160.0)\nItem 3: Conjunto Manutenção Impressora / Copiadora características adicionais: espessura: 1,75 mm, componentes: filamento tpu, t (qtd 40.0)",
    "valor_3d": 133802.8,
    "link": "https://pncp.gov.br/app/editais/17577524000142/2026/68"
-  },
-  {
-   "controle": "00394452000103-1-001268/2027",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "28/12/2026 09:00",
-   "encerra_iso": "2026-12-28T09:00",
-   "uf": "RJ",
-   "municipio": "Rio de Janeiro",
-   "orgao": "COMANDO DO EXERCITO",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 57/2027",
-   "objeto": "Aquisição de equipamentos odontológicos (Odonto - PAASSEX 2027), podendo incluir instalação, treinamento e garantia, nos\ntermos da tabela  em anexo e dos  descritivos complementares em anexo, conforme condições e exigências estabelecidas neste\ninstrumento.",
-   "itens_txt": "Item 9: Impressora 3d padrão: msla, tipo gabinete: fechado, material gabinete: polímero, conexão: usb e wifi, área mínima de imp (qtd 1.0)\nItem 10: Equipamentos Diversos Para Serviços Profissionais tipo 2: máquina de lavar e curar, voltagem: bivolt, padrão: de mesa, m (qtd 1.0)",
-   "valor_3d": 16174.9933,
-   "link": "https://pncp.gov.br/app/editais/00394452000103/2027/1268"
-  },
-  {
-   "controle": "01612681000101-1-000041/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "28/12/2026 09:00",
-   "encerra_iso": "2026-12-28T09:00",
-   "uf": "RR",
-   "municipio": "Uiramutã",
-   "orgao": "MUNICIPIO DE UIRAMUTA",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 26/2026",
-   "objeto": "REGISTRO DE PREÇOS PARA FUTURA EVENTUAL PRESTAÇÃO DE SERVIÇOS EM MANUTENÇÃO PREVENTIVA E CORRETIVA EM COMPUTADORES E IMPRESSORAS, INCLUINDO FORNECIMENTO DE PREÇAS, PARA ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E DESPORTO DO MUNICÍPIO DE UIRAMUTÃ/RR",
-   "itens_txt": "Item 6: Peça / Acessório - Impressora / Copiadora tipo 2: bico, aplicação 1: impressora 3d (qtd 1.0)",
-   "valor_3d": 200000.0,
-   "link": "https://pncp.gov.br/app/editais/01612681000101/2026/41"
   },
   {
    "controle": "08349086000174-1-000150/2026",
