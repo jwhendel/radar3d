@@ -1,22 +1,6 @@
 {
- "atualizado_em": "2026-12-28T17:41-03:00",
+ "atualizado_em": "2026-12-29T14:48-03:00",
  "itens": [
-  {
-   "controle": "29138302000102-1-000261/2026",
-   "novo": "NÃO",
-   "nivel": "Alta (3D no objeto)",
-   "encerra": "29/12/2026 09:59",
-   "encerra_iso": "2026-12-29T09:59",
-   "uf": "RJ",
-   "municipio": "Itaguaí",
-   "orgao": "MUNICIPIO DE ITAGUAI",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 084/2026",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO INTEGRADA DE SOLUÇÂO EDUCACIONAL DE FABRICAÇÃO DIGITAL E PROTOTIPAGEM TRIDIMENSIONAL, COMPOSTA POR IMPRESSORAS 3D, INSTALAÇÃO, CONFIGURAÇÃO, TESTES OPERACIONAIS, TREINAMENTO INICIAL, SUPORTE TÉCNICO REMOTO E PRESENCIAL, MANUTENÇÃO PREVENTIVA E CORRETIVA, REPOSIÇÃO DE BICOS DE IMPRESSÃO, PEÇAS E COMPONENTES, RESERVA TÉCNICA INTEGRADA, ACOMPANHAMENTO OPERACIONAL, GARANTIA DE DISPONIBILIDADE E FORNECIMENTO DE CONSUMÍVEIS, DESTINADA AO ATENDIMENTO DA",
-   "itens_txt": "Item 2310817: Disponibilização mensal de solução educacional de fabricação digital e prototipagem tridimensional, composta por impress (qtd 1080.0)\nItem 2310818: Filamento PLA ou PLA+ compatível com os equipamentos ofertados, destinado à composição do kit inicial de implantação, te (qtd 720.0)",
-   "valor_3d": 1317733.2000000002,
-   "link": "https://pncp.gov.br/app/editais/29138302000102/2026/261"
-  },
   {
    "controle": "25107525000151-1-000500/2026",
    "novo": "NÃO",
@@ -64,22 +48,6 @@
    "itens_txt": "Item 1: Impressora 3d alimentação: bivolt, características adicionais: com aquecimento, velocidade de impressão 600 mm/s, conexã (qtd 20.0)\nItem 2: Conjunto Manutenção Impressora / Copiadora componentes: filamento pla, tipo: filamento, tipo impressora: 3d (qtd 160.0)\nItem 3: Conjunto Manutenção Impressora / Copiadora características adicionais: espessura: 1,75 mm, componentes: filamento tpu, t (qtd 40.0)",
    "valor_3d": 133802.8,
    "link": "https://pncp.gov.br/app/editais/17577524000142/2026/68"
-  },
-  {
-   "controle": "08349086000174-1-000150/2026",
-   "novo": "NÃO",
-   "nivel": "Média (item 3D dentro de lote)",
-   "encerra": "29/12/2026 08:15",
-   "encerra_iso": "2026-12-29T08:15",
-   "uf": "RN",
-   "municipio": "Felipe Guerra",
-   "orgao": "MUNICIPIO DE FELIPE GUERRA",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 028/2026",
-   "objeto": "Formação de Sistema de Registro de Preços (SRP) para futura e eventual contratação de empresas especializadas na prestação de serviços gráficos — abrangendo encadernações, impressões, confecção de adesivos e materiais impressos em geral —, bem como no fornecimento de brindes e artigos personalizados com aplicação de logomarcas, identificações, imagens, textos e demais elementos visuais, destinados ao atendimento das necessidades operacionais das Secretarias Municipais e de suas unidades vinculad",
-   "itens_txt": "Item 17: 0011435 - MEDALHAS IMPRESSÃO 3D, COM ALTO RELEVO, PARA EVENTOS ESPORTIVOS E OUTROS (qtd 400.0)",
-   "valor_3d": 4640.0,
-   "link": "https://pncp.gov.br/app/editais/08349086000174/2026/150"
   },
   {
    "controle": "34164319000174-1-000235/2026",
@@ -130,6 +98,22 @@
    "link": "https://pncp.gov.br/app/editais/23221351000128/2026/58"
   },
   {
+   "controle": "10838653000106-1-000773/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "07/01/2027 08:00",
+   "encerra_iso": "2027-01-07T08:00",
+   "uf": "ES",
+   "municipio": "Alegre",
+   "orgao": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA DO ESPIRITO SANTO",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 115/2026",
+   "objeto": "Aquisição de materiais didático-pedagógicos, destinados ao atendimento das necessidades do Núcleo de Educação Ambiental e Agroecologia (NEAA) e do Polo de Educação Ambiental da Mata Atlântica (PEAMA), do Instituto Federal do Espírito Santo (Ifes) - Campus de Alegre.",
+   "itens_txt": "Item 7: Maquete Permanente material estrutura: aluminio e placas em mdf revestido, modelo: interativa que ilustra o fenômeno das (qtd 1.0)\nItem 8: Maquete Permanente material estrutura: aluminio e placas em mdf revestido, modelo: interativa que ilustra o fenômeno das (qtd 1.0)\nItem 9: Maquete Permanente material estrutura: aluminio e placas em mdf revestido, modelo: interativa que ilustra o fenômeno das (qtd 1.0)",
+   "valor_3d": 2085.0,
+   "link": "https://pncp.gov.br/app/editais/10838653000106/2026/773"
+  },
+  {
    "controle": "76105634000170-1-000321/2026",
    "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
@@ -144,6 +128,22 @@
    "itens_txt": "Item 9: IMPRESSORA 3D (qtd 60.0)",
    "valor_3d": 51057.0,
    "link": "https://pncp.gov.br/app/editais/76105634000170/2026/321"
+  },
+  {
+   "controle": "07528292000189-1-000119/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "13/01/2027 08:30",
+   "encerra_iso": "2027-01-13T08:30",
+   "uf": "CE",
+   "municipio": "Beberibe",
+   "orgao": "MUNICIPIO DE BEBERIBE",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 1512001/2026",
+   "objeto": "Registro de preços para futura e eventual aquisição de materiais e equipamentos odontológicos destinados ao atendimento das Unidades de Saúde e dos serviços da Rede Municipal de Saúde, sob responsabilidade da Secretaria Municipal de Saúde do Município de Beberibe/CE.\r\n\r\n",
+   "itens_txt": "Item 284: RESINA PARA IMPRESSÃO 3D DE PLACAS MIORRELAXANTES (250G) - Resina biocompatível Classe I transparente para bruxismo. (qtd 30.0)\nItem 287: RESINA PARA IMPRESSÃO 3D DE BASE DE PROVA / TRY-IN (1000G) - Resina 3D bege translúcida para prova estética/funcional. (qtd 30.0)\nItem 582: RESINA PARA IMPRESSÃO 3D DE PLACAS MIORRELAXANTES (250G) - Resina biocompatível Classe I transparente para bruxismo. (qtd 10.0)\nItem 585: RESINA PARA IMPRESSÃO 3D DE BASE DE PROVA / TRY-IN (1000G) - Resina 3D bege translúcida para prova estética/funcional. (qtd 10.0)",
+   "valor_3d": 36202.4,
+   "link": "https://pncp.gov.br/app/editais/07528292000189/2026/119"
   },
   {
    "controle": "63025530000104-1-004884/2026",
@@ -208,6 +208,22 @@
    "itens_txt": "Item 23: Impressora 3d padrão: msla, tipo gabinete: fechado, material gabinete: polímero, conexão: usb e wifi, área mínima de imp (qtd 2.0)\nItem 24: Impressora 3d padrão: sla, tipo gabinete: fechado, conexão: usb, área mínima de impressão: larg: 115 x prof.: 115 x alt. (qtd 2.0)",
    "valor_3d": 17216.34,
    "link": "https://pncp.gov.br/app/editais/10626896000172/2026/482"
+  },
+  {
+   "controle": "10779511000107-1-000311/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "03/03/2027 09:00",
+   "encerra_iso": "2027-03-03T09:00",
+   "uf": "RJ",
+   "municipio": "Campos dos Goytacazes",
+   "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA FLUMINENSE.",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 292/2026",
+   "objeto": "Aquisição de materiais de consumo, insumos, componentes mecânicos, elétricos e eletrônicos, materiais de informática, ferramentas, equipamentos de proteção individual e demais materiais destinados ao atendimento das demandas dos projetos acadêmicos e das equipes de competição do Campus Campos Centro do Instituto Federal Fluminense. ",
+   "itens_txt": "Item 60: Conjunto Manutenção Impressora / Copiadora Conjunto Manutenção Impressora / Copiadora, Tipo:Filamento, Componentes:Filam (qtd 8.0)\nItem 174: Conjunto Manutenção Impressora / Copiadora Conjunto Manutenção Impressora / Copiadora, Tipo:Filamento, Componentes:Filam (qtd 8.0)",
+   "valor_3d": 2597.92,
+   "link": "https://pncp.gov.br/app/editais/10779511000107/2026/311"
   },
   {
    "controle": "45787678000102-1-000269/2026",
