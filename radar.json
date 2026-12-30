@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T14:48-03:00",
+ "atualizado_em": "2026-12-30T14:31-03:00",
  "itens": [
   {
    "controle": "25107525000151-1-000500/2026",
@@ -99,7 +99,7 @@
   },
   {
    "controle": "10838653000106-1-000773/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "07/01/2027 08:00",
    "encerra_iso": "2027-01-07T08:00",
@@ -130,8 +130,24 @@
    "link": "https://pncp.gov.br/app/editais/76105634000170/2026/321"
   },
   {
-   "controle": "07528292000189-1-000119/2026",
+   "controle": "00394452000103-1-001382/2027",
    "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "12/01/2027 10:00",
+   "encerra_iso": "2027-01-12T10:00",
+   "uf": "AM",
+   "municipio": "Tabatinga",
+   "orgao": "COMANDO DO EXERCITO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 50/2027",
+   "objeto": "Aquisição de materiais de construção",
+   "itens_txt": "Item 281: Tinta Artística composição: a base de resina acrílica, tipo: dimensional relevo 3d metallic, cor: verde, aplicação: arte (qtd 350.0)",
+   "valor_3d": 6650.0,
+   "link": "https://pncp.gov.br/app/editais/00394452000103/2027/1382"
+  },
+  {
+   "controle": "07528292000189-1-000119/2026",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "13/01/2027 08:30",
    "encerra_iso": "2027-01-13T08:30",
@@ -178,6 +194,22 @@
    "link": "https://pncp.gov.br/app/editais/00394452000103/2026/26619"
   },
   {
+   "controle": "92963560000160-1-001707/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "14/01/2027 09:59",
+   "encerra_iso": "2027-01-14T09:59",
+   "uf": "RS",
+   "municipio": "Porto Alegre",
+   "orgao": "MUNICIPIO DE PORTO ALEGRE",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 503/2026",
+   "objeto": "[Portal de Compras Públicas] - Aquisição de materiais de tecnologia interativos (telas de projeção e interativa, passador de slides, caneta 3d e lupa de bancada) para Administração Pública Municipal.",
+   "itens_txt": "Item 5: Caneta de impressao 3D, c/ Kit filamentos (qtd 12.0)",
+   "valor_3d": 1385.04,
+   "link": "https://pncp.gov.br/app/editais/92963560000160/2026/1707"
+  },
+  {
    "controle": "45279635000108-1-001073/2026",
    "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
@@ -211,7 +243,7 @@
   },
   {
    "controle": "10779511000107-1-000311/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "03/03/2027 09:00",
    "encerra_iso": "2027-03-03T09:00",
