@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T14:31-03:00",
+ "atualizado_em": "2026-12-31T14:45-03:00",
  "itens": [
   {
    "controle": "25107525000151-1-000500/2026",
@@ -131,7 +131,7 @@
   },
   {
    "controle": "00394452000103-1-001382/2027",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "12/01/2027 10:00",
    "encerra_iso": "2027-01-12T10:00",
@@ -178,6 +178,22 @@
    "link": "https://pncp.gov.br/app/editais/63025530000104/2026/4884"
   },
   {
+   "controle": "10744098000145-1-000379/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "13/01/2027 12:00",
+   "encerra_iso": "2027-01-13T12:00",
+   "uf": "CE",
+   "municipio": "Limoeiro do Norte",
+   "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO CEARA",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 4/2026",
+   "objeto": "Aquisição por sistema de registro de preços, na modalidade Pregão, de equipamentos e materiais de consumo para aulas práticas dos Cursos do Eixo de Controle e Processos Industriais do IFCE - Campus de Limoeiro e demais Campi da Central de Compras Vale do Jaguaribe , conforme condições e exigências estabelecidas no Termo de Referência.",
+   "itens_txt": "Item 2: Impressora 3d padrão: fff/fdm, tipo gabinete: aberto, conexão: usb, alimentação: bivolt, padrão filamentos: abs e pla, c (qtd 10.0)",
+   "valor_3d": 30050.0,
+   "link": "https://pncp.gov.br/app/editais/10744098000145/2026/379"
+  },
+  {
    "controle": "00394452000103-1-026619/2026",
    "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
@@ -195,7 +211,7 @@
   },
   {
    "controle": "92963560000160-1-001707/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "14/01/2027 09:59",
    "encerra_iso": "2027-01-14T09:59",
@@ -208,6 +224,22 @@
    "itens_txt": "Item 5: Caneta de impressao 3D, c/ Kit filamentos (qtd 12.0)",
    "valor_3d": 1385.04,
    "link": "https://pncp.gov.br/app/editais/92963560000160/2026/1707"
+  },
+  {
+   "controle": "16695025000197-1-001589/2026",
+   "novo": "SIM",
+   "nivel": "Média (item 3D dentro de lote)",
+   "encerra": "18/01/2027 09:00",
+   "encerra_iso": "2027-01-18T09:00",
+   "uf": "MG",
+   "municipio": "Belo Horizonte",
+   "orgao": "POLICIA MILITAR DO ESTADO DE MINAS GERAIS",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 395/2026",
+   "objeto": "SUPRIMENTOS PARA MANUTENÇÃO EM TELECOMUNICAÇÕES",
+   "itens_txt": "Item 3: SUPRIMENTO PARA IMPRESSORA 3D - IDENTIFICACAO: FILAMENTO DIAMETRO 1,75 MM; MATERIA-PRIMA: ABS PREMIUM; (qtd 51.0)",
+   "valor_3d": 3760.23,
+   "link": "https://pncp.gov.br/app/editais/16695025000197/2026/1589"
   },
   {
    "controle": "45279635000108-1-001073/2026",
