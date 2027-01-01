@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T14:45-03:00",
+ "atualizado_em": "2027-01-01T14:59-03:00",
  "itens": [
   {
    "controle": "25107525000151-1-000500/2026",
@@ -179,7 +179,7 @@
   },
   {
    "controle": "10744098000145-1-000379/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "13/01/2027 12:00",
    "encerra_iso": "2027-01-13T12:00",
@@ -227,7 +227,7 @@
   },
   {
    "controle": "16695025000197-1-001589/2026",
-   "novo": "SIM",
+   "novo": "NÃO",
    "nivel": "Média (item 3D dentro de lote)",
    "encerra": "18/01/2027 09:00",
    "encerra_iso": "2027-01-18T09:00",
